@@ -93,6 +93,9 @@ a:active {
     font-size: 1em;
     text-transform: uppercase;
     color: #F26521;
+    border-top: 1px solid;
+    border-left: 3px solid;
+    padding-left: 1em;
 }
 
 /* estilos para el cuadro de testimonios */
