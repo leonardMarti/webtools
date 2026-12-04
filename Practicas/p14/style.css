@@ -1,6 +1,7 @@
 body {
     font-family: Verdana, Geneva, sans-serif;
     font-size: 100%;
+    margin: 0;
 
     /* degradado de fondo en la parte superior de la página, de http://www.colorzilla.com/gradient-editor/ */
     background: -moz-linear-gradient(top,  #ffa853 0%, #fdf9bd 2%);
