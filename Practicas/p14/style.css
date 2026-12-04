@@ -41,16 +41,25 @@ a:active {
 /* estilos para la sección de introducción */
 #intro {
     text-align: center;
+    margin-top: 2em;
+    margin-bottom: 1em;
 }
+
+#intro h1 {
+    margin-bottom: 0;
+}
+
 #intro h2 {
     font-size: 1.2em;
     text-transform: uppercase;
     letter-spacing: .2em;
     color: #f26521;
+    margin-top: -10px;
 }
 #intro p {
     font-family: Georgia, "Times New Roman", Times, serif;
     font-style: italic;
+    margin: 1em;
 }
 
 /* estilos para la navegación */
