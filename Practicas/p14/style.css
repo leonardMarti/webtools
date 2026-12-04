@@ -16,6 +16,7 @@ body {
 
 a {
     text-decoration: none;
+    border-bottom: 1px dotted;
 }
 
 /* estilos de enlace */
