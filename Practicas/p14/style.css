@@ -4,15 +4,15 @@ body {
     margin: 0;
 
     /* degradado de fondo en la parte superior de la página, de http://www.colorzilla.com/gradient-editor/ */
-    background: -moz-linear-gradient(top,  #ffa853 0%, #fdf9bd 2%);
+    background: -moz-linear-gradient(top,  #F6E2E9 0%, #FEFAF3 2%);
     background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#ffa853),color-stop(2%,#fdf9bd));
-    background: -webkit-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    background: -o-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    background: -ms-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    background: linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
+    background: -webkit-linear-gradient(top,  #F6E2E9 0%,#D49A9A 2%);
+    background: -o-linear-gradient(top,  #F6E2E9 0%,#D49A9A 2%);
+    background: -ms-linear-gradient(top,  #F6E2E9 0%,#D49A9A 2%);
+    background: linear-gradient(top,  #F6E2E9 0%,#D49A9A 2%);
     filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffa853', endColorstr='#fdf9bd',GradientType=0 );
     background-repeat: repeat-x;
-    background-color: #fdf9bd; /* Navegadores antiguos */
+    background-color: #D49A9A; /* Navegadores antiguos */
 }
 
 a {
@@ -53,7 +53,7 @@ a:active {
     font-size: 1.2em;
     text-transform: uppercase;
     letter-spacing: .2em;
-    color: #f26521;
+    color: #B4E4D6;
     margin-top: -10px;
 }
 #intro p {
@@ -64,7 +64,7 @@ a:active {
 
 /* estilos para la navegación */
 #nav {
-    background-color: #751c54;
+    background-color: #B8CFB3;
 }
 #nav ul {
     list-style:none;
@@ -95,20 +95,20 @@ a:active {
     background-color: #FFF;
     line-height: 1.5em;
     padding: 1em;
-    border: 3px double #FFBC53;
+    border: 3px double #D1EDD3;
     border-radius: 20px;
     margin: 1em;
 }
 #products h2 {
     font-size: 1.2em;
-    color: #ac267b;
+    color: #84A282;
     text-align: center;
     text-transform: uppercase;
 }
 #products h3 {
     font-size: 1em;
     text-transform: uppercase;
-    color: #F26521;
+    color: #B4E4D6;
     border-top: 1px solid;
     border-left: 3px solid;
     padding-left: 1em;
@@ -118,7 +118,7 @@ a:active {
 /* estilos para el cuadro de testimonios */
 
 #testimonials {
-    background: #FFBC53 url(images/ex-circle-corner.gif) no-repeat left top;
+    background: #FEF3E2 url(images/ex-circle-corner.gif) no-repeat left top;
     font-size: .875em;
     line-height: 1.5;
     color: #633;
@@ -138,7 +138,7 @@ a:active {
 /* estilos varios */
 
 em { 
-    color: #F26521;
+    color: #B4E4D6;
 }
 
 p#copyright {
