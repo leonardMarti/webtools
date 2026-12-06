@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro al Concurso ¡Chidos mis Tenis!</title>
+    <!-- c. Hoja de estilos externa -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Archivo JS externo -->
+    <script src="main.js" defer></script>
+</head>
+<body>
+
+    <!-- Header y Barra de Navegación -->
+    <header>
+        <h1>Concurso ¡Chidos mis Tenis!</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#concurso">Concurso</a></li>
+                <li><a href="#footer">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main>
+        <!-- Sección de introducción -->
+        <section id="inicio">
+            <h2>¿Quieres ganar unos Tenis Mike® personalizados?</h2>
+            <p>Justifica por qué tus tenis se tienen que ir y podrías ser uno de los diez afortunados ganadores.</p>
+        </section>
+
+        <!-- Sección del Formulario -->
+        <section id="concurso">
+            <!-- Mensajes de error de JavaScript -->
+            <div id="divErrores"></div>
+
+            <form id="formulario" action="concurso.php" method="post" enctype="multipart/form-data" novalidate>    <!-- nota novalide -->
+                
+                <fieldset>
+                    <legend>Información del Participante</legend>
+                    <!-- Ojo: name="name" porque así lo lee el PHP del profe -->
+                  <div class="input-box">
+    <input type="text" id="nombre" name="name" placeholder=" " required>
+    <label for="nombre">Nombre</label>
+</div>
+
+<div class="input-box">
+    <input type="email" id="email" name="email" placeholder=" " required>
+    <label for="email">Dirección de E-mail</label>
+</div>
+
+<div class="input-box">
+    <input type="tel" id="telefono" name="telephone" placeholder=" " >
+    <label for="telefono">Número Telefónico</label>
+</div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Mis tenis son TAN viejos...</legend>
+                    <label for="razon">Mis tenis son tan feos porque...</label>
+                    <textarea id="razon" name="story" rows="4" maxlength="250" placeholder="Máximo 250 caracteres..." ></textarea>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Diseña tus Mike personalizados</legend>
+                    
+                    <p>Color <em>(escoge uno)</em>:</p>
+                    <label class="inline-label"><input type="radio" name="color" value="Red" checked> Rojo</label>
+                    <label class="inline-label"><input type="radio" name="color" value="Blue"> Azul</label>
+                    <label class="inline-label"><input type="radio" name="color" value="Black"> Negro</label>
+                    <label class="inline-label"><input type="radio" name="color" value="Silver"> Plateado</label>
+
+                    <p>Características <em>(escoge al menos una)</em>:</p>
+                    <!-- Ojo: name="features[]" -->
+                    <label class="inline-label"><input type="checkbox" name="features[]" value="Sparkley laces"> Cordones brillantes</label>
+                    <label class="inline-label"><input type="checkbox" name="features[]" value="Metallic logo"> Logo metálico</label>
+                    <label class="inline-label"><input type="checkbox" name="features[]" value="Light-up heels"> Suela luminosa</label>
+                    <label class="inline-label"><input type="checkbox" name="features[]" value="MP3-enabled"> WiFi integrado</label>
+
+                    <label for="talla">Talla (Las medidas reflejan el estándar masculino):</label>
+                    <select id="talla" name="size">
+                        <option value="">Seleccionar</option>
+                        <option value="25">25</option>
+                        <option value="26">26</option>
+                        <option value="27">27</option>
+                        <option value="28">28</option>
+                        <option value="29">29</option>
+                        <option value="30">30</option>
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <label for="foto">Sube una foto de tus tenis viejos (opcional):</label>
+                    <input type="file" id="foto" name="foto">
+
+                    <label for="fecha">¿Cuándo compraste tus tenis?</label>
+                    <input type="date" id="fecha" name="fecha">
+
+                    <label for="anos">¿Cuántos años los has usado?</label>
+                    <input type="number" id="anos" name="anos" min="1" max="20" value="5">
+
+                    <label for="colorfavorito">Color favorito en general:</label>
+                    <input type="color" id="colorfavorito" name="colorfavorito" value="#ff0000">
+                </fieldset>
+
+                <!-- Botones -->
+                <div class="button-group">
+                    <input type="submit" value="¡Pimp My Shoes! (Enviar)">
+                    <input type="reset" value="Reiniciar">
+                </div>
+
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <p>&copy; 2026 Concurso Chidos mis Tenis. Todos los derechos reservados.</p>
+        <address>
+            <p>Contacto: <a href="mailto:info@chidosmistenis.com">info@chidosmistenis.com</a></p>
+                <a href="#inicio" class="volver-inicio">
+        ↑ Volver al inicio
+    </a>
+
+        </address>
+    </footer>
+
+</body>
+</html>

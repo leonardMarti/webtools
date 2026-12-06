@@ -1,0 +1,321 @@
+/* c.i Formateo de texto y tipografía */
+body{
+    background:
+        linear-gradient(
+            rgba(0,0,0,.2),
+            rgba(0,0,0,.2)
+        ),
+        url("IMG.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+/* c.i Colores y estructura general */
+header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    /* c.iv Diseño de caja (margin y padding) */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+/* Navegación */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffd700; /* Color dorado al pasar el mouse */
+}
+
+/* Contenedor principal */
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Sección de introducción */
+#inicio {
+    text-align: center;
+    margin-bottom: 30px;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+/* Formulario y su diseño de caja */
+form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+fieldset {
+    margin-bottom: 20px;
+    border: 2px solid #e0e0e0;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #fafafa;
+}
+
+legend {
+    font-weight: bold;
+    color: #667eea;
+    padding: 0 10px;
+    font-size: 1.1em;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    color: #444;
+    font-weight: 500;
+}
+.input-box {
+    position: relative;
+    margin: 20px 0;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 14px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.input-box label {
+    position: absolute;
+    left: 12px;
+    top: 14px;
+    background: white;
+    padding: 0 5px;
+    color: #888;
+    transition: 0.3s ease;
+    pointer-events: none;
+}
+
+/* Cuando seleccionas el campo */
+.input-box input:focus + label,
+
+/* Cuando ya escribiste algo */
+.input-box input:not(:placeholder-shown) + label {
+    top: -10px;
+    left: 10px;
+    font-size: 12px;
+    color: #667eea;
+    font-weight: bold;
+}
+
+input[type="text"], 
+input[type="email"], 
+input[type="tel"], 
+textarea, 
+select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-family: inherit;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus, 
+input[type="email"]:focus, 
+input[type="tel"]:focus, 
+textarea:focus, 
+select:focus {
+    border-color: #667eea;
+    outline: none;
+    box-shadow: 0 0 8px rgba(102, 126, 234, 0.3);
+}
+
+/* Botones */
+input[type="submit"], 
+input[type="reset"] {
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 0 10px;
+    transition: all 0.3s ease;
+}
+
+input[type="submit"] {
+    background-color: #667eea;
+    color: white;
+}
+
+input[type="submit"]:hover {
+    background-color: #5a6fd6;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+input[type="reset"] {
+    background-color: #ff4757;
+    color: white;
+}
+
+input[type="reset"]:hover {
+    background-color: #ff6b81;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 71, 87, 0.4);
+}
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    transform: translateY(-5px) scale(1.05);
+}
+
+.inline-label {
+    display: inline-block;
+    margin-right: 15px;
+    font-weight: normal;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 0.9em;
+    color: white;
+    background: linear-gradient(90deg,
+        #667eea,
+        #764ba2,
+        #ff4757,
+        #2ed573);
+
+    background-size: 400% 400%;
+
+    animation: gradienteFooter 8s ease infinite;
+}
+@keyframes gradienteFooter {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Estilos para los errores que genera el JS */
+#errores {
+    color: red;
+    font-weight: bold;
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: #ffe0e0;
+    border-radius: 6px;
+    /*display: none;*/
+    border-left: 5px solid red;
+}
+
+#errores ul {
+    margin: 0;
+    padding-left: 20px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffd700;
+    animation: brincar 0.5s ease;
+}
+
+@keyframes brincar {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+html {
+    scroll-behavior: smooth;
+}
+
+#inicio,
+#concurso,
+#footer {
+    scroll-margin-top: 80px;
+}footer {
+    position: relative;
+}
+
+.volver-inicio {
+    position: absolute;
+    right: 20px;
+    bottom: 15px;
+
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    font-size: 0.85rem;
+
+    transition: all 0.3s ease;
+}.volver-inicio:hover {
+    color: white;
+    animation: saltito 0.5s ease;
+}
+
+@keyframes saltito {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}html {
+    scroll-behavior: smooth;
+}
